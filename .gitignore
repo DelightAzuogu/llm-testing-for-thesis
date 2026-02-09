@@ -1,0 +1,15 @@
+/.env
+/.env.local
+/.env.development
+/.env.production
+/.env.test
+
+/gemma/
+/node_modules/
+/phi3-mini-phishing-Q4_K_M/
+/qwen3-8B/
+llama
+
+.idea
+extractTest.js
+/results/
